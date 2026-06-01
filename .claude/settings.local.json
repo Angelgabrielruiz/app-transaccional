@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze *)",
+      "Bash(brew install *)",
+      "Bash(pdftoppm -v)",
+      "Bash(pdftotext \"/Users/angelgabrielruizarreola/Documents/UNIVERSIDAD/programacion_movil_II/app_transaccional/Provider.pdf\" -)",
+      "Bash(pdftotext \"/Users/angelgabrielruizarreola/Documents/UNIVERSIDAD/programacion_movil_II/app_transaccional/Tema 02. Widgets básicos v2.pdf\" -)"
+    ]
+  }
+}
